@@ -1,0 +1,14 @@
+{
+  "scripts": [
+    {
+      "file": "scripts/inspect_image.py",
+      "runnable": "python3 scripts/inspect_image.py <image-path>",
+      "needs": ["python3"]
+    },
+    {
+      "file": "scripts/crop_zoom.py",
+      "runnable": "python3 scripts/crop_zoom.py <image-path> <output-dir>",
+      "needs": ["python3", "sips"]
+    }
+  ]
+}
